@@ -37,7 +37,6 @@ Claude reads the `description` field in each `SKILL.md` and activates the releva
 |-------|-------------|
 | `planning-mode` | Manual read-only planning workflow to create or review an approval-ready plan before executing |
 | `github-safety-check` | Screens open-source repos, packages, scripts, and skills for risks before trying them |
-| `copilot-workflow-architect` | Designs optimized workflows across approved Copilot and Microsoft 365 tools |
 
 ### Creation & Voice
 
