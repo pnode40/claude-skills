@@ -43,7 +43,6 @@ Claude reads the `description` field in each `SKILL.md` and activates the releva
 | Skill | Description |
 |-------|-------------|
 | `eric-voice` | Write or rewrite messages, emails, and responses in Eric's direct practitioner voice |
-| `create-video` | Front door for brainstorming or building videos with HyperFrames |
 | `frontend-slides` | Create zero-dependency, animation-rich HTML presentations from scratch or from PowerPoint files |
 
 ## License
