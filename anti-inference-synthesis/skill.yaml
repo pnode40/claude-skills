@@ -1,0 +1,6 @@
+name: anti-inference-synthesis
+version: 2.0.0
+entry: SKILL.md
+description: >-
+  Discipline for summarizing, synthesizing, or extracting from any source (document, transcript, article, dataset, deck, PDF, meeting notes, research paper, search results, pasted text) without adding inferences the source never made. Use whenever you represent what a source says: summarize, synthesize, distill, extract, pull key points, give the gist or takeaways, recap, condense, compare sources, or "tell me what this says," even for short sources and even when the word summarize is not used. Prevents four failures: stating an inference as if the source said it, citing a line or figure that is not in the source, resolving ambiguity or contradiction into a cleaner answer than the source supports, and presenting a partial read as complete. Do NOT use for original drafting, brainstorming, or opinion pieces with no source being represented.
+install: In Claude, go to Customize > Skills and upload the zip, or copy the folder into your skills directory.

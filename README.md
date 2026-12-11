@@ -17,65 +17,36 @@ Skills are available immediately in any Claude Code session.
 
 ## How Skills Work
 
-Claude reads the `description` field in each `SKILL.md` and automatically activates the relevant skill based on what you're working on. For example, open a `.tsx` file and `react-expert` activates. Mention a `.pdf` file and the `pdf` skill loads.
-
-You can also invoke any skill explicitly with `/skill-name`.
+Claude reads the `description` field in each `SKILL.md` and activates the relevant skill based on what you're working on. You can also invoke skills explicitly with `/skill-name` (some skills, like `critique-this` and `planning-mode`, are manual-only).
 
 ## Skills
 
-### Development
+### Quality, Verification & Thinking
 
 | Skill | Description |
 |-------|-------------|
-| `react-expert` | React 18+ components, hooks, Server Components, Next.js App Router, React 19 features |
-| `typescript-pro` | Advanced TypeScript generics, type guards, branded types, tRPC end-to-end type safety |
-| `fullstack-guardian` | Security-focused full-stack development across database, API, and UI layers |
-| `webapp-testing` | Playwright-based testing for local web apps — screenshots, logs, UI verification |
-| `debugging-wizard` | Systematic bug isolation via stack trace analysis, log correlation, and hypothesis-driven debugging |
-| `spec-miner` | Reverse-engineer specs from legacy/undocumented codebases |
+| `anti-inference-synthesis` | Discipline for summarizing, synthesizing, or extracting from sources without adding unstated inferences |
+| `anti-overconfidence` | Verification discipline for capability claims and factual gaps before stating something is true or possible |
+| `critique-this` | Harsh-critic rubric and multi-pass improvement loop (work/enterprise criteria). Manual-only (`/critique-this`) |
+| `critique-this-personal` | Harsh-critic rubric and multi-pass improvement loop tailored for personal decisions (finance, health, projects) |
+| `get-more-perspectives` | Stress-tests strategic decisions across 5 expert advisor lenses with a vote split and synthesized verdict |
+| `what-am-i-missing` | Finds the gap between what you asked for and what's actually possible in your current environment |
 
-### Workflow & Methodology
-
-| Skill | Description |
-|-------|-------------|
-| `build` | Full development methodology (brainstorm → plan → TDD → review → verify → finish) for significant features and new projects. Invoke with `/build`. |
-
-### Architecture & Planning
+### Workflow, Planning & Safety
 
 | Skill | Description |
 |-------|-------------|
-| `planning-with-files` | File-based task planning (task_plan.md, findings.md, progress.md) for complex multi-step work |
-| `mcp-builder` | Build MCP servers in Python (FastMCP) or TypeScript to integrate external APIs |
-| `skill-creator` | Create and update Claude Code skills |
-| `changelog-generator` | Auto-generate user-facing changelogs from git commit history |
+| `planning-mode` | Manual read-only planning workflow to create or review an approval-ready plan before executing |
+| `github-safety-check` | Screens open-source repos, packages, scripts, and skills for risks before trying them |
+| `copilot-workflow-architect` | Designs optimized workflows across approved Copilot and Microsoft 365 tools |
 
-### Design & UI
-
-| Skill | Description |
-|-------|-------------|
-| `ui-ux-pro-max` | UI/UX intelligence: 50+ styles, 161 palettes, 99 UX guidelines across 10 stacks |
-| `ui-styling` | shadcn/ui, Radix UI, Tailwind CSS — accessible components, dark mode, theming |
-| `design` | Full design suite: logos, brand identity, banners, icons, social assets, HTML presentations |
-| `design-system` | Three-layer token architecture (primitive→semantic→component), CSS variables, component specs |
-| `banner-design` | Banners for social media, ads, and web in 13+ styles |
-| `slides` | Strategic HTML presentations with Chart.js, design tokens, and copywriting formulas |
-| `brand` | Brand voice, visual identity, messaging frameworks, style guides |
-
-### Documents & Files
+### Creation & Voice
 
 | Skill | Description |
 |-------|-------------|
-| `pdf` | Read, merge, split, watermark, encrypt, OCR, and create PDFs |
-| `docx` | Create, read, edit, and format Word documents |
-| `pptx` | Create, parse, edit, and combine PowerPoint presentations |
-| `xlsx` | Read, edit, create, and convert spreadsheet files (.xlsx, .csv, .tsv) |
-
-## Credits
-
-Skills sourced from:
-- [claudekit](https://github.com/anthropics/claudekit) — `banner-design`, `brand`, `design`, `design-system`, `slides`, `ui-styling`
-- [Jeffallan](https://github.com/Jeffallan) — `react-expert`, `typescript-pro`, `fullstack-guardian`, `debugging-wizard`, `spec-miner`
-- Community contributions — remaining skills
+| `eric-voice` | Write or rewrite messages, emails, and responses in Eric's direct practitioner voice |
+| `create-video` | Front door for brainstorming or building videos with HyperFrames |
+| `frontend-slides` | Create zero-dependency, animation-rich HTML presentations from scratch or from PowerPoint files |
 
 ## License
 
