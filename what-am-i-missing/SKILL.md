@@ -1,6 +1,6 @@
 ---
 name: "what-am-i-missing"
-description: "Use when Eric shares something impressive (a clip, post, file or tool) and wants to know how it was made or whether he could do it, says he doesn't know what to ask for, or asks what Claude or Copilot could do that he isn't using. Finds the gap between what he asked and what's possible. Not for a task on the shared item itself (a caption, a summary), a single yes-or-no capability question, or checking whether a tool is safe to install (use github-safety-check)."
+description: "Use when Eric shares something impressive (a clip, post, file or tool) and wants to know how it was made or whether he could do it, says he doesn't know what to ask for, or asks what his AI tools (Claude, Antigravity, Copilot, etc.) could do that he isn't using. Finds the gap between what he asked and what's possible. Not for a task on the shared item itself (a caption, a summary), a single yes-or-no capability question, or checking whether a tool is safe to install (use github-safety-check)."
 ---
 
 # What am I missing

@@ -1,6 +1,6 @@
 ---
 name: eric-voice
-description: "Write or rewrite anything in Eric's voice (Slack messages, emails, paragraphs, Claude.ai responses). Use whenever Eric asks for a rewrite, asks you to write something 'in my voice,' asks for a Slack message or email, or says a draft doesn't sound like him. This is his personal voice skill and takes priority over any generic internal-writing or humanizer skill."
+description: "Write or rewrite anything in Eric's voice (Slack messages, emails, paragraphs, AI assistant responses). Use whenever Eric asks for a rewrite, asks you to write something 'in my voice,' asks for a Slack message or email, or says a draft doesn't sound like him. This is his personal voice skill and takes priority over any generic internal-writing or humanizer skill."
 ---
 
 # Eric's Voice

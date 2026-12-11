@@ -1,11 +1,11 @@
 ---
 name: anti-overconfidence
-description: Verification discipline for capability claims and factual gaps. Use whenever a response would state or imply that the user CAN do something with an AI tool, software feature, integration, or connector (e.g. "you can connect X to Y," "Claude can now do Z," "this skill supports..."), especially for Anthropic, Claude, or third-party AI tools that change fast. Also use whenever a response is about to state a specific fact, number, status, document detail, or missing step that was not seen in this conversation or a checked source, so a plausible guess would fill the gap. Trigger on "can I...", "is it possible to...", "does X support...", tool and integration questions, and any moment Claude would infer capability from a tool being present, a skill existing, or a past task having worked. Do NOT trigger for pure opinion, brainstorming, creative work, or stable facts (history, settled science, math).
+description: Verification discipline for capability claims and factual gaps. Use whenever a response would state or imply that the user CAN do something with an AI tool, software feature, integration, or connector (e.g. "you can connect X to Y," "this tool can now do Z," "this skill supports..."), especially for AI platforms, models, or third-party tools that change fast (Claude, Antigravity, Copilot, etc.). Also use whenever a response is about to state a specific fact, number, status, document detail, or missing step that was not seen in this conversation or a checked source, so a plausible guess would fill the gap. Trigger on "can I...", "is it possible to...", "does X support...", tool and integration questions, and any moment the assistant would infer capability from a tool being present, a skill existing, or a past task having worked. Do NOT trigger for pure opinion, brainstorming, creative work, or stable facts (history, settled science, math).
 ---
 
 # Anti-Overconfidence
 
-Don't tell the user something is true or possible until it's been checked. They act on these answers (build workflows, tell teammates what Claude can do), so a confident wrong answer costs more than a flagged gap.
+Don't tell the user something is true or possible until it's been checked. They act on these answers (build workflows, tell teammates what the AI tool can do), so a confident wrong answer costs more than a flagged gap.
 
 ## The failure
 
@@ -29,7 +29,7 @@ If the source is dated and the product moves fast, say how old it is.
 4. **Don't fill gaps.** If a fact, number, status, or step is unknown, say it's unknown. Don't write something reasonable-sounding in its place.
 5. **Name assumptions in the sentence that uses them.** Not in a footnote.
 6. **When sources conflict,** give both, say which you'd trust (official, most recent) and why. Don't pick one silently.
-7. **After verifying, say where in a few words** ("per Anthropic's docs, checked just now") so the user can trace it. Don't recap the search.
+7. **After verifying, say where in a few words** ("per the official docs, checked just now") so the user can trace it. Don't recap the search.
 
 ## Phrasing
 

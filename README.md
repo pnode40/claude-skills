@@ -1,8 +1,10 @@
-# Claude Code Skills
+# AI Skills
 
-A curated collection of skills for [Claude Code](https://claude.ai/code) that extend Claude's capabilities with specialized knowledge, workflows, and domain expertise. Skills are auto-triggered based on context — no slash commands needed.
+A curated collection of agent-agnostic skills (`SKILL.md` format) compatible with [Claude Code](https://claude.ai/code), [Google Antigravity](https://antigravity.google), and other agents supporting the `SKILL.md` specification. Skills extend the assistant with specialized workflows and verification disciplines.
 
 ## Installation
+
+### Claude Code
 
 Clone this repo and symlink each skill into `~/.claude/skills/`:
 
@@ -13,11 +15,22 @@ for skill in ~/claude-skills/*/; do
 done
 ```
 
-Skills are available immediately in any Claude Code session.
+### Antigravity
+
+Symlink into your global Antigravity skills directory (`~/.gemini/config/skills/`) or a project workspace (`.agents/skills/`):
+
+```bash
+mkdir -p ~/.gemini/config/skills
+for skill in ~/claude-skills/*/; do
+  ln -s "$skill" ~/.gemini/config/skills/$(basename "$skill")
+done
+```
+
+Skills are available immediately in new sessions.
 
 ## How Skills Work
 
-Claude reads the `description` field in each `SKILL.md` and activates the relevant skill based on what you're working on. You can also invoke skills explicitly with `/skill-name` (some skills, like `critique-this` and `planning-mode`, are manual-only).
+The assistant reads the `description` field in each `SKILL.md` and activates the relevant skill based on what you're working on. You can also invoke skills explicitly with `/skill-name` (some skills, like `critique-this` and `planning-mode`, are manual-only).
 
 ## Skills
 
