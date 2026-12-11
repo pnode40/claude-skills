@@ -27,8 +27,7 @@ Claude reads the `description` field in each `SKILL.md` and activates the releva
 |-------|-------------|
 | `anti-inference-synthesis` | Discipline for summarizing, synthesizing, or extracting from sources without adding unstated inferences |
 | `anti-overconfidence` | Verification discipline for capability claims and factual gaps before stating something is true or possible |
-| `critique-this` | Harsh-critic rubric and multi-pass improvement loop (work/enterprise criteria). Manual-only (`/critique-this`) |
-| `critique-this-personal` | Harsh-critic rubric and multi-pass improvement loop tailored for personal decisions (finance, health, projects) |
+| `critique-this-personal` | Harsh-critic rubric and multi-pass improvement loop tailored for personal decisions (finance, health, projects). Manual-only (`/critique-this`) |
 | `get-more-perspectives` | Stress-tests strategic decisions across 5 expert advisor lenses with a vote split and synthesized verdict |
 | `what-am-i-missing` | Finds the gap between what you asked for and what's actually possible in your current environment |
 
