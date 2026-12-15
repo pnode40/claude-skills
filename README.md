@@ -30,7 +30,7 @@ Skills are available immediately in new sessions.
 
 ### Cline
 
-Cline reads global skills from `~/.cline/skills/`, so symlink each skill there:
+Cline reads global skills from `~/.cline/skills/` (`%USERPROFILE%\.cline\skills\` on Windows), so symlink each skill there:
 
 ```bash
 mkdir -p ~/.cline/skills
@@ -39,7 +39,21 @@ for skill in ~/claude-skills/*/; do
 done
 ```
 
-Copy the skill folders instead of symlinking if your filesystem doesn't handle symlinks well; both work, and Cline picks up either. Open the Skills tab (the scale icon at the bottom of the Cline panel) to see them and toggle any skill off, then invoke one as `/skill-name` — for example `/planning-mode` or `/critique-this`.
+On Windows, symlinks need Developer Mode or an elevated shell, so copy the folders from PowerShell instead:
+
+```powershell
+git clone https://github.com/pnode40/claude-skills.git $env:USERPROFILE\claude-skills
+$dst = "$env:USERPROFILE\.cline\skills"
+New-Item -ItemType Directory -Force -Path $dst | Out-Null
+'planning-mode','critique-this' | ForEach-Object {
+  Copy-Item -Recurse -Force "$env:USERPROFILE\claude-skills\$_" "$dst\$_"
+}
+Get-ChildItem "$dst\*\SKILL.md"
+```
+
+Open the Skills tab (the scale icon at the bottom of the Cline panel) to see the installed skills and toggle any of them off, then invoke one as `/skill-name` — for example `/planning-mode` or `/critique-this`.
+
+If a skill doesn't appear in the `/` menu: check that `SKILL.md` sits directly inside the skill folder (not one level deeper, which happens when a zip unpacks into a second folder), confirm the skill is listed in the Skills tab, and reload the window. Cline reads the skill list when a task starts, so a task opened before the copy won't see it. Older Cline builds without a Skills tab can still run the same files as workflows — copy the `SKILL.md` into `.clinerules/workflows/planning-mode.md` and `planning-mode` shows up as a `/` command.
 
 Rules that matter when copying a skill by hand: the folder name must match the skill's `name` field exactly, and the `description` must be 1,024 characters or shorter. Every skill in this repo already complies.
 
