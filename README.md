@@ -1,6 +1,6 @@
 # AI Skills
 
-A curated collection of agent-agnostic skills (`SKILL.md` format) compatible with [Claude Code](https://claude.ai/code), [Google Antigravity](https://antigravity.google), and other agents supporting the `SKILL.md` specification. Skills extend the assistant with specialized workflows and verification disciplines.
+A curated collection of agent-agnostic skills (`SKILL.md` format) compatible with [Claude Code](https://claude.ai/code), [Cline](https://cline.bot), [Google Antigravity](https://antigravity.google), and other agents supporting the `SKILL.md` specification. Skills extend the assistant with specialized workflows and verification disciplines.
 
 ## Installation
 
@@ -27,6 +27,23 @@ done
 ```
 
 Skills are available immediately in new sessions.
+
+### Cline
+
+Cline reads global skills from `~/.cline/skills/`, so symlink each skill there:
+
+```bash
+mkdir -p ~/.cline/skills
+for skill in ~/claude-skills/*/; do
+  ln -s "$skill" ~/.cline/skills/$(basename "$skill")
+done
+```
+
+Copy the skill folders instead of symlinking if your filesystem doesn't handle symlinks well; both work, and Cline picks up either. Open the Skills tab (the scale icon at the bottom of the Cline panel) to see them and toggle any skill off, then invoke one as `/skill-name` — for example `/planning-mode` or `/critique-this`.
+
+Rules that matter when copying a skill by hand: the folder name must match the skill's `name` field exactly, and the `description` must be 1,024 characters or shorter. Every skill in this repo already complies.
+
+Cline also reads project skills from `.cline/skills/`, `.clinerules/skills/`, `.claude/skills/`, and `.agents/skills/` inside a workspace, so a skill installed for Claude Code in a project works without a second copy. `~/.claude/skills/` is not read by Cline — use `~/.cline/skills/` for personal installs.
 
 ## How Skills Work
 

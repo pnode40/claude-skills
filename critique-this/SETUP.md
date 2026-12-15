@@ -16,6 +16,8 @@ Claude's settings layout changes from time to time. If you can't find the Skills
 
 **Claude Code users:** unzip it into `~/.claude/skills/` so you have `~/.claude/skills/critique-this/SKILL.md`. Then type `/critique-this`.
 
+**Cline users:** put this `critique-this` folder in `~/.cline/skills/` (global) or `.cline/skills/` inside your project, so you have `~/.cline/skills/critique-this/SKILL.md`. Then type `/critique-this`, or just say "critique this".
+
 ## How to use it
 
 After Claude produces something you want improved, type:
