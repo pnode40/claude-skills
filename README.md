@@ -59,6 +59,8 @@ Rules that matter when copying a skill by hand: the folder name must match the s
 
 Cline also reads project skills from `.cline/skills/`, `.clinerules/skills/`, `.claude/skills/`, and `.agents/skills/` inside a workspace, so a skill installed for Claude Code in a project works without a second copy. `~/.claude/skills/` is not read by Cline — use `~/.cline/skills/` for personal installs.
 
+Global installs are shared by every Cline client — the desktop app, the IDE extension, and the CLI — and apply to every project. A global skill also takes precedence over a same-named project skill, so nothing in a workspace can shadow these. The Skills tab lists them globally; each skill has one toggle, not one per project.
+
 ## How Skills Work
 
 The assistant reads the `description` field in each `SKILL.md` and activates the relevant skill based on what you're working on. You can also invoke skills explicitly with `/skill-name` (some skills, like `critique-this` and `planning-mode`, are manual-only).
